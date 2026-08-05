@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://via.placeholder.com/900x200.png?text=Lily-Stone+Banner" alt="Lily-Stone Banner" />
-</p>
-
-<p align="center">
   <img src="https://avatars.githubusercontent.com/u/313011852?v=4" width="140" alt="Lily's avatar" style="border-radius:50%" />
 </p>
 
